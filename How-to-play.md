@@ -24,6 +24,8 @@ Items are a type of card that must be attached to a unit. In order to play an it
 ## Enchantments
 Enchantments are cards that remain on the board like units. However, they cannot attack or block. Instead, they have lasting effects that modify the game over time. Enchantments cannot be killed in the same way units can be. Instead every enchantment has a level of power as well as an empower cost. During their turn, the owner of the enchantment may pay its empower cost to increase its power by one. Similarly, the owner's opponent may pay the empower cost to diminish its power by one. When an enchantment has no power left, it is dispelled and goes to the crypt.
 
+You can empower or diminish an enchantment on the [board](Game-Zones#Board) by clicking on it during your turn, if you have enough energy to pay the empower cost.
+
 # Attacking and Blocking
 The primary way to damage your opponent and thus move closer to winning the game is by attacking them with units. The primary way to avoid attack damage, it by assigning units to block your opponents attackers. Both have specific prerequisites.
 
