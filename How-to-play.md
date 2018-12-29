@@ -9,7 +9,7 @@ In order to play a card, you must first have the the right resources. There are 
 There are four types of cards in the game, spells, units, items and enchantments.
 
 #### Spells
-The simplest type of card is a spell. When a spell is cast it has an immediate effect based on the rules in its text box. As soon as its effect is done, it goes to the [crypt](zones#Crypt) and cannot be used again.
+The simplest type of card is a spell. When a spell is cast it has an immediate effect based on the rules in its text box. As soon as its effect is done, it goes to the [crypt](Game-Zones#Crypt) and cannot be used again.
 
 #### Units
 The next type of cards are units. Units, like spells, may have immediate effects upon being played. In addition, they remain on the board where they can attack, block, and have reoccuring triggered effects. Attacking is the primary means of dealing damage to your opponent, and will be covered on the next section.
