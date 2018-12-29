@@ -1,5 +1,4 @@
-Normally, an attacking unit may be blocked by an unexhausted unit the defending player controls (See [Attacking and Blocking](How-to-play#attacking-and-blocking).
-). However, some units have special abilities that make them harder to block. 
+Normally, an attacking unit may be blocked by an unexhausted unit the defending player controls (See [Attacking and Blocking](How-to-play#attacking-and-blocking)). However, some units have special abilities that make them harder to block. 
 
 ## Unblockable
 The simplest type of evasion is unblockability. These units simply cannot be blocked at all.
